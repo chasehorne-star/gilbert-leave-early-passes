@@ -1,6 +1,5 @@
-// Add your Supabase project values here before deploying.
-// These are public browser values. Never put a service-role key in this file.
+// Public browser configuration. Never put a service-role key in this file.
 window.APP_CONFIG = {
-  SUPABASE_URL: "https://YOUR_PROJECT_ID.supabase.co",
-  SUPABASE_ANON_KEY: "YOUR_SUPABASE_ANON_KEY"
+  SUPABASE_URL: "https://slfyfqznilxmdfhbjzse.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_DajfGETXZEtCLv59voO9pg_FpFZbE_X"
 };
